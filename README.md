@@ -295,6 +295,9 @@ The RAG pipeline retrieves relevant document context before generating an answer
 
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/7ba60784-5d2c-4c3a-a1c8-7bc23da11b7c" />
 <img width="1916" height="967" alt="image" src="https://github.com/user-attachments/assets/77e4a9aa-917b-4140-b0ae-56fe84d49f20" />
+<img width="1600" height="816" alt="image" src="https://github.com/user-attachments/assets/52c4abaa-0fe9-45bb-9784-ea3460a2684b" />
+<img width="1275" height="611" alt="image" src="https://github.com/user-attachments/assets/3bd1d94b-3c1f-4195-9669-fcde1539d02d" />
+
 <img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/741d29d8-fecd-4566-8edf-a578e421ef53" />
 
 
